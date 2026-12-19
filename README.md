@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Santhiyalakshmi 👋
 
-<!--
-**santhiyast1723/santhiyast1723** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Java Backend Developer | Java • Spring Boot • SQL
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🎓 Learning Java and backend development
+- 💻 Building REST APIs with Spring Boot
+- 🗄️ Working with SQL databases
+- 🌱 Learning new technologies every day
+- 📫 Reach me at: santhiyast.1723@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- **Language:** Java
+- **Framework:** Spring Boot
+- **Database:** SQL (MySQL)
+- **Tools:** Git, GitHub, VS Code
+
+## 📌 Projects
+Coming soon...
+
+## 🤝 Let's Connect
+- LinkedIn: https://www.linkedin.com/in/santhiyalakshmi-p-1a00a0398/
+
+
